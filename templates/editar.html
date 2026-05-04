@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Editar Producto</h2>
+<form method="POST">
+    <p>Nombre: <input type="text" name="name" value="{{ producto.name }}" required></p>
+    <p>Precio: <input type="number" step="0.01" name="price" value="{{ producto.price }}" required></p>
+    <p>Stock: <input type="number" name="stock" value="{{ producto.stock }}" required></p>
+    <button type="submit" class="btn btn-edit">Actualizar</button>
+    <a href="{{ url_for('index') }}" class="btn" style="background-color: gray;">Cancelar</a>
+</form>
+{% endblock %}
